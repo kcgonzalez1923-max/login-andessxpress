@@ -21,3 +21,7 @@ Están en usuarios.csv (datos inventados para el taller).
 - logica/: clase LogicaNegocio
 - interfaz/: clase VentanaLogin
 - pruebas/: pruebas automáticas
+
+## Pruebas del sistema
+
+El sistema AndesExpress cuenta con 6 pruebas unitarias ejecutadas satisfactoriamente.
